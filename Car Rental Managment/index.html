@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Car Rental Management System</title>
+
+    
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+    <h1>CarRent</h1>
+    <nav>
+        <a onclick="showSection('home')">Home</a>
+        <a onclick="showSection('cars')">Cars</a>
+        <a onclick="showSection('booking')">Booking</a>
+        <a onclick="showSection('contact')">Contact</a>
+    </nav>
+</header>
+
+<!-- HOME -->
+<section id="home" class="section active hero">
+    <h2>Rent Your Dream Car</h2>
+    <p>Affordable • Reliable • Premium Indian Cars</p>
+    <button onclick="showSection('cars')">View Cars</button>
+</section>
+
+<!-- CARS -->
+<section id="cars" class="section">
+    <h2 class="section-title">Available Cars</h2>
+
+    <div class="car-grid">
+        <div class="car-card">
+            <img src="swiftmarutisuzukiswiftrightfrontthreequarter.webp" alt="">
+            <h3>Maruti Swift</h3>
+            <p>₹2000 / day</p>
+        </div>
+
+        <div class="car-card">
+            <img src="i20rightfrontthreequarter.webp" alt="">
+            <h3>Hyundai i20</h3>
+            <p>₹2200 / day</p>
+        </div>
+
+        <div class="car-card">
+            <img src="nexontatanexonrightfrontthreequarter.webp" alt="">
+            <h3>Tata Nexon</h3>
+            <p>₹2500 / day</p>
+        </div>
+
+        <div class="car-card">
+            <img src="thartharfaceliftrightfrontthreequarter.webp" alt="">
+            <h3>Mahindra Thar</h3>
+            <p>₹3500 / day</p>
+        </div>
+
+        <div class="car-card">
+            <img src="kianewseltosexteriorleftfrontthreequarter.webp" alt="">
+            <h3>Kia Seltos</h3>
+            <p>₹3000 / day</p>
+        </div>
+
+        <div class="car-card">
+            <img src="hyundaicretarightfrontthreequarter.webp" alt="">
+            <h3>Hyundai Creta</h3>
+            <p>₹3200 / day</p>
+        </div>
+
+        <div class="car-card">
+            <img src="hondacityfrontview.webp" alt="">
+            <h3>Honda City</h3>
+            <p>₹2800 / day</p>
+        </div>
+
+        <div class="car-card">
+            <img src="marutisuzukibalenoexteriorrightfrontthreequarter.webp" alt="">
+            <h3>Maruthi Baleno</h3>
+            <p>₹2100 / day</p>
+        </div>
+
+        <div class="car-card">
+            <img src="tataharrierexteriorrightfrontthreequarter.webp" alt="">
+            <h3>Tata Harrier</h3>
+            <p>₹3300 / day</p>
+        </div>
+
+        <div class="car-card">
+            <img src="toyotainnovacrystarightfrontthreequarter.webp" alt="">
+            <h3>Toyota Innova</h3>
+            <p>₹3600 / day</p>
+        </div>
+    </div>
+</section>
+
+<!-- BOOKING -->
+<section id="booking" class="section booking">
+    <h2 class="section-title">Book Your Car</h2>
+
+    <form id="bookingForm">
+        <input type="text" id="name" placeholder="Your Name">
+        <input type="date" id="date">
+        <select id="car">
+            <option value="">Select Car</option>
+            <option>Maruti Swift</option>
+            <option>Hyundai i20</option>
+            <option>Tata Nexon</option>
+            <option>Mahindra Thar</option>
+            <option>Kia Seltos</option>
+            <option>Hyundai Creta</option>
+            <option>Honda City</option>
+            <option>Maruti Baleno</option>
+            <option>Tata Harrier</option>
+            <option>Toyota Innova</option>
+        </select>
+        <button type="submit">Confirm Booking</button>
+    </form>
+
+    <p id="result"></p>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="section contact">
+    <h2 class="section-title">Contact Us</h2>
+    <p>📧 bharanidharan2974@gmail.com</p>
+    <p>📞 +91 9492430359</p>
+</section>
+
+<footer>
+    <p>© 2026 CarRent. All rights reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

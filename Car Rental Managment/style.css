@@ -1,0 +1,133 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: #f5f7fb;
+    color: #222;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 40px;
+    background: linear-gradient(90deg, #2563eb, #1e40af);
+    color: white;
+}
+
+.header nav a {
+    margin-left: 20px;
+    cursor: pointer;
+    font-weight: 500;
+}
+
+.section {
+    display: none;
+    padding: 60px 40px;
+}
+
+.section.active {
+    display: block;
+}
+
+.hero {
+    text-align: center;
+    color: white;
+    background: linear-gradient(120deg, #2563eb, #3b82f6);
+    padding: 120px 20px;
+}
+
+.hero button {
+    margin-top: 20px;
+    padding: 12px 30px;
+    border: none;
+    background: #facc15;
+    color: #111;
+    font-weight: 600;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 40px;
+    font-size: 32px;
+}
+
+.car-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+}
+
+.car-card {
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    transition: transform 0.3s;
+}
+
+.car-card:hover {
+    transform: translateY(-8px);
+}
+
+.car-card img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+}
+
+.car-card h3 {
+    margin: 15px;
+}
+
+.car-card p {
+    margin: 0 15px 15px;
+    font-weight: 600;
+    color: #2563eb;
+}
+
+.booking form {
+    max-width: 400px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.booking input, .booking select, .booking button {
+    padding: 12px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+.booking button {
+    background: #2563eb;
+    color: white;
+    font-weight: 600;
+    border: none;
+    cursor: pointer;
+}
+
+#result {
+    margin-top: 20px;
+    text-align: center;
+    font-weight: 600;
+}
+
+.contact {
+    text-align: center;
+    font-size: 18px;
+}
+
+footer {
+    background: #1e293b;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
